@@ -1,0 +1,6 @@
+{
+  "id": "link-embed",
+  "name": "Link Embed Cards",
+  "version": "1.0.0",
+  "description": "Renders Obsidian Link Embed code blocks as bookmark cards."
+}
