@@ -20,31 +20,32 @@ function parseEmbedBlock(raw) {
   return data;
 }
 
-module.exports = function (eleventyConfig) {
-  eleventyConfig.addTransform("obsidian-link-embed", function (content) {
-    if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) {
-      return content;
-    }
+module.exports = {
+  setupEleventy(eleventyConfig) {
+    eleventyConfig.addTransform("obsidian-link-embed", function (content) {
+      if (!this.page.outputPath || !this.page.outputPath.endsWith(".html")) {
+        return content;
+      }
 
-    return content.replace(
-      /<pre><code class="language-embed">([\s\S]*?)<\/code><\/pre>/g,
-      (_, rawCode) => {
-        const decoded = rawCode
-          .replace(/&quot;/g, '"')
-          .replace(/&#39;/g, "'")
-          .replace(/&amp;/g, "&")
-          .replace(/&lt;/g, "<")
-          .replace(/&gt;/g, ">");
+      return content.replace(
+        /<pre><code class="language-embed">([\s\S]*?)<\/code><\/pre>/g,
+        (_, rawCode) => {
+          const decoded = rawCode
+            .replace(/&quot;/g, '"')
+            .replace(/&#39;/g, "'")
+            .replace(/&amp;/g, "&")
+            .replace(/&lt;/g, "<")
+            .replace(/&gt;/g, ">");
 
-        const { title, description, url, image, favicon } = parseEmbedBlock(decoded);
-        if (!url) return _;
+          const { title, description, url, image, favicon } = parseEmbedBlock(decoded);
+          if (!url) return _;
 
-        let hostname = url;
-        try {
-          hostname = new URL(url).hostname;
-        } catch {}
+          let hostname = url;
+          try {
+            hostname = new URL(url).hostname;
+          } catch {}
 
-        return `
+          return `
           <a class="dg-link-embed-card" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">
             <div class="dg-link-embed-body">
               <div class="dg-link-embed-title">${escapeHtml(title || url)}</div>
@@ -57,7 +58,8 @@ module.exports = function (eleventyConfig) {
             ${image ? `<div class="dg-link-embed-thumb"><img src="${escapeHtml(image)}" alt="" loading="lazy" /></div>` : ""}
           </a>
         `;
-      }
-    );
-  });
+        }
+      );
+    });
+  }
 };
