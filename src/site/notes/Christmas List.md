@@ -62,7 +62,6 @@ url: "https://www.newbalance.com/pd/tds-mt2/MT2V1_LI-FTW-857722.html?dwvar_MT2V1
 favicon: ""
 aspectRatio: "100"
 ```
-
 ```embed
 title: "Plastic surgery cop with specs — Quinn Guarino"
 image: "http://static1.squarespace.com/static/5876f34dbe6594c2844bc339/6704d35235745e15ad0c0c88/6a6665eacc64063e79a03826/1785095746159/IMG_3709.jpeg?format=1500w"
