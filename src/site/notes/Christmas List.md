@@ -2,7 +2,14 @@
 {"dg-publish":true,"permalink":"/christmas-list/","dgHomeLink":"false","dgShowBacklinks":"false","dgShowLocalGraph":"false","dgShowFileTree":"false","dgEnableSearch":"false","dgShowToc":"false","dg-note-properties":{}}
 ---
 
-**Instant Pot Rio** 6qt
+```embed
+title: "Instant Pot RIO 6QT"
+image: "http://instantpot.com/cdn/shop/files/IB_112-0212-01_Duo-V6-Unibody-6QT_ATF_Square_Tile1.png?v=1745618942"
+description: "Whip up wow-worthy meals with the Instant Pot® RIO™ Multi-Cooker. Sleek, stylish, and ready to tackle whatever's on the menu."
+url: "https://instantpot.com/products/instant-pot-rio-6qt-multi-cooker?_pos=3&_sid=c7a4e142e&_ss=r"
+favicon: ""
+aspectRatio: "94"
+```
 
 ```embed
 title: "Lu Walstad Bobble Blocks tee"
