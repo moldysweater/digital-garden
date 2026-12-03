@@ -5,7 +5,7 @@
 **Instant Pot Rio** 6qt
 
 ```embed
-title: "Bobble Blocks tee"
+title: "Lu Walstad Bobble Blocks tee"
 image: "https://assets.bigcartel.com/product_images/5745fbc3-744f-4f81-be30-ecbd548b0993/bobble-blocks-tee.jpg?auto=format&fit=max&h=1200&w=1200"
 description: "100% cotton heavyweight boxy tee, garment dyed a light bone-grey and screen printed locally in NYC. Sizing for these shirts runs a bit big. Model is 5'11\" wearing size L All sales final! Please allow 1-2 weeks for shipping."
 url: "https://luwalstad.bigcartel.com/product/bobble-blocks-tee"
