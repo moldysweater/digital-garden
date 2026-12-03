@@ -21,7 +21,7 @@ aspectRatio: "125.1303441084463"
 ```
 
 ```embed
-title: "FEVER / R036VANILLA CREAM, R+ JET BLACK SILVER MIRROR - RIDAR"
+title: "Running Sunglasses - RIDAR FEVER"
 image: "https://ridarsport.com/web/product/big/202609/82f39e132383bb3b6c06a7e550501f32.jpg"
 description: ""
 url: "https://ridarsport.com/product/detail.html?product_no=191&cate_no=57&display_group=1"
@@ -29,7 +29,7 @@ favicon: ""
 aspectRatio: "150"
 ```
 ```embed
-title: "STRAP / RA002VANILLA CREAM - RIDAR"
+title: "Running Sunglasses Head Strap"
 image: "https://ridarsport.com/web/product/big/202404/d4fd07dad1b08e280cd5834665618f1d.jpg"
 description: ""
 url: "https://ridarsport.com/product/detail.html?product_no=230&cate_no=142&display_group=1"
