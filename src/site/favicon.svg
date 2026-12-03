@@ -1,24 +1,51 @@
-<svg id="emoji" viewBox="0 0 72 72" version="1.1" xmlns="http://www.w3.org/2000/svg">
-  <g id="color">
-    <rect x="37.0753" y="36.0532" width="26.8836" height="18.1139" fill="#FFFFFF"/>
-    <polygon fill="#EA5A47" stroke="#EA5A47" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" points="50.2353,23.2 38.1,36 63.5,36"/>
-    <path fill="#EA5A47" d="M47.3,26l-6.4,6.0595v-8.5733c0-0.9313,0.7549-1.4162,1.6862-1.4162h3.0276 c0.9313,0,1.6862,0.4849,1.6862,1.4162C47.3,23.4862,47.3,26,47.3,26z"/>
-    <rect x="43" y="42" width="6" height="12" fill="#A57939"/>
-    <rect x="54" y="42" width="6" height="5" fill="#92D3F5"/>
-    <path fill="#B1CC33" d="M41.0059,28.3393c0-3.3123-3.4447-6.0025-7.6937-6.0025c-0.3549,0.0029-0.7095,0.025-1.0622,0.0662 c-1.7995-3.4553-5.7065-5.8554-10.2499-5.8554c-6.2478,0-11.3122,4.5286-11.3122,10.1144c0.0012,0.3692,0.0247,0.738,0.0704,1.1043 C7.9656,28.6665,6,30.8102,6,33.3136c0,3.3123,3.4446,6.0025,7.6936,6.0025c1.6151,0.0139,3.2056-0.4022,4.6137-1.207 c1.8177,1.4766,4.7264,2.4385,8.0154,2.4385c5.5105,0,9.9776-2.6875,9.9776-6.0025c-0.0009-0.2191-0.0214-0.4377-0.0612-0.6531 C39.0357,32.9904,41.0059,30.8453,41.0059,28.3393z"/>
-  </g>
-  <g id="hair"/>
-  <g id="skin"/>
-  <g id="skin-shadow"/>
-  <g id="line">
-    <polyline fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" points="46,27 50.2353,23 64,35.0976 64,54 38,54 38,41.5482"/>
-    <rect x="43" y="42" width="6" height="12" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"/>
-    <rect x="54" y="42" width="6" height="5" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"/>
-    <polyline fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" points="43.5,23 46.5,23 46.5,26"/>
-    <path fill="none" stroke="#000000" stroke-miterlimit="10" stroke-width="2" d="M31.245,39.3396"/>
-    <polyline fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" points="22.5,54 22.5,46.8269 17.5,42"/>
-    <line x1="23.0408" x2="25.885" y1="46.7265" y2="43.7657" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
-    <path fill="none" stroke="#000000" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M41.0059,28.3393 c0-3.3123-3.4447-6.0025-7.6937-6.0025c-0.3549,0.0029-0.7095,0.025-1.0622,0.0662c-1.7995-3.4553-5.7065-5.8554-10.2499-5.8554 c-6.2478,0-11.3122,4.5286-11.3122,10.1144c0.0012,0.3692,0.0247,0.738,0.0704,1.1043C7.9656,28.6665,6,30.8102,6,33.3136 c0,3.3123,3.4446,6.0025,7.6936,6.0025c1.6151,0.0139,3.2056-0.4022,4.6137-1.207c1.8177,1.4766,4.7264,2.4385,8.0154,2.4385 c5.5105,0,9.9776-2.6875,9.9776-6.0025c-0.0009-0.2191-0.0214-0.4377-0.0612-0.6531 C39.0357,32.9904,41.0059,30.8453,41.0059,28.3393z"/>
-    <line x1="63.5" x2="42.5" y1="36" y2="36" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"/>
-  </g>
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generator: visioncortex VTracer 1.0.0-alpha.4 -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="512" height="512">
+<path d="M216,80l88,0l0,8l16,0l0,8l-24,0l0-8l-72,0l0,8l-24,0l0-8l16,0Z" fill="#000000"/>
+<path d="M184,96l16,0l0,8l-8,0l0,8l-16,0l0-8l8,0Z" fill="#000000"/>
+<path d="M320,96l16,0l0,8l8,0l0,8l8,0l0,8l8,0l0,16l8,0l0,24l-8,0l0-16l-8,0l0-16l-8,0l0-8l-8,0l0-8l-8,0l0-8l-8,0Z" fill="#000000"/>
+<path d="M168,112l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M152,120l16,0l0,8l-8,0l0,8l-8,0l0,8l-8,0l0-16l8,0Z" fill="#000000"/>
+<path d="M136,144l8,0l0,16l-8,0l0,16l-8,0l0,16l-8,0l0,8l-24,0l0-8l-16,0l0,8l-16,0l0,8l-8,0l0-16l16,0l0-8l32,0l0,8l8,0l0-8l8,0l0-16l8,0l0-16l8,0Z" fill="#000000"/>
+<path d="M184,144l16,0l0,8l-8,0l0,32l-8,0Z" fill="#000000"/>
+<path d="M304,144l8,0l0,24l-8,0Z" fill="#000000"/>
+<path d="M224,160l8,0l0,32l24,0l0,8l-32,0l0-8l-32,0l0-8l24,0l0-8l8,0Z" fill="#000000"/>
+<path d="M256,160l16,0l0,24l16,0l0-8l8,0l0-8l8,0l0,16l-8,0l0,8l-40,0l0-8l-8,0l0-16l8,0Z" fill="#000000"/>
+<path d="M368,160l8,0l0,24l40,0l0,8l-24,0l0,8l-16,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M160,184l16,0l0,8l-16,0Z" fill="#000000"/>
+<path d="M312,184l16,0l0,8l-16,0Z" fill="#000000"/>
+<path d="M152,192l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M176,192l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M304,192l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M328,192l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M416,192l24,0l0,8l8,0l0,8l-16,0l0-8l-16,0Z" fill="#000000"/>
+<path d="M48,208l8,0l0,16l-8,0l0,56l8,0l0,16l8,0l0,8l8,0l0,8l16,0l0,8l24,0l0-8l24,0l0-8l8,0l0,8l8,0l0,24l8,0l0,8l8,0l0,16l16,0l0-16l8,0l0,40l24,0l0,8l-32,0l0-16l-8,0l0-8l-16,0l0,8l-40,0l0-8l-8,0l0-8l-8,0l0-8l-8,0l0-24l-16,0l0-8l-16,0l0-8l-8,0l0-8l-8,0l0-16l-8,0l0-72l8,0Zm72,112l0,8l-16,0l0,16l8,0l0,16l16,0l0,8l24,0l0-8l8,0l0-8l-8,0l0-8l-8,0l0-24Z" fill="#000000"/>
+<path d="M80,208l24,0l0,8l-16,0l0,8l-8,0l0,16l-8,0l0,24l-8,0l0-32l8,0l0-16l8,0Z" fill="#000000"/>
+<path d="M448,208l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M104,216l8,0l0,56l-8,0l0,8l-8,0l0-32l8,0Z" fill="#000000"/>
+<path d="M168,216l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M312,216l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M456,216l8,0l0,8l8,0l0,16l8,0l0,56l-8,0l0-48l-8,0l0-16l-8,0Z" fill="#000000"/>
+<path d="M176,232l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M208,232l8,0l0,24l-8,0Z" fill="#000000"/>
+<path d="M392,232l24,0l0,8l16,0l0,8l8,0l0,16l8,0l0,8l-16,0l0-16l-8,0l0-8l-16,0l0-8l-16,0Z" fill="#000000"/>
+<path d="M168,240l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M304,240l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M384,240l8,0l0,16l-8,0l0,16l16,0l0,8l8,0l0,16l-32,0l0-48l8,0Zm0,40l0,8l8,0l0-8Z" fill="#000000"/>
+<path d="M312,248l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M200,256l8,0l0,32l-8,0Z" fill="#000000"/>
+<path d="M192,288l8,0l0,56l-8,0Z" fill="#000000"/>
+<path d="M272,296l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M464,296l8,0l0,24l-8,0l0,8l-8,0l0,8l-16,0l0,24l-8,0l0-16l-40,0l0-8l40,0l0-8l16,0l0-8l8,0l0-8l8,0Z" fill="#000000"/>
+<path d="M264,304l8,0l0,16l-8,0Z" fill="#000000"/>
+<path d="M256,320l8,0l0,16l-8,0Z" fill="#000000"/>
+<path d="M360,320l16,0l0,8l16,0l0,8l-16,0l0,8l-8,0l0,16l-8,0l0,8l-8,0l0-16l8,0l0-16l8,0l0-8l-8,0Z" fill="#000000"/>
+<path d="M248,336l8,0l0,16l-8,0Z" fill="#000000"/>
+<path d="M232,352l16,0l0,8l24,0l0-8l16,0l0,8l-8,0l0,8l-48,0Z" fill="#000000"/>
+<path d="M424,360l8,0l0,16l-8,0l0,8l-40,0l0,16l-16,0l0,8l-24,0l0-8l16,0l0-8l16,0l0-16l8,0l0-8l8,0l0,8l24,0l0-8l8,0Z" fill="#000000"/>
+<path d="M224,368l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M344,368l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M216,376l8,0l0,8l-8,0Z" fill="#000000"/>
+<path d="M328,376l16,0l0,8l-8,0l0,8l8,0l0,8l-16,0l0-8l-8,0l0-8l8,0Z" fill="#000000"/>
+<path d="M224,384l24,0l0,8l72,0l0,8l-80,0l0-8l-16,0Z" fill="#000000"/>
 </svg>
