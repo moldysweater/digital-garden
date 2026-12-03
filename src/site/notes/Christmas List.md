@@ -38,7 +38,6 @@ url: "https://www.newbalance.com/pd/tds-mt2/MT2V1_LI-FTW-857722.html?dwvar_MT2V1
 favicon: ""
 aspectRatio: "100"
 ```
-
 ```embed
 title: "Black Greasy Gibson Shoe | Solovair | Handmade in England"
 image: "http://nps-solovair.com/cdn/shop/files/S3-995-BG-G_Black_Greasy_Gibson_Shoe_1_f298c8fb-bf78-4aad-b3fb-d3c520b4dc67_1200x1200.jpg?v=1787528240"
@@ -56,7 +55,6 @@ url: "https://quinnguarino.org/for-sale/plastic-surgery-cop-with-specs"
 favicon: ""
 aspectRatio: "130.24"
 ```
-
 ```embed
 title: "Atonemo™ Streamplayer"
 image: "http://atonemo.com/cdn/shop/files/atonemo-share-streamplayer.jpg?v=1793113308"
