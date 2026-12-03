@@ -2,6 +2,8 @@
 {"dg-publish":true,"permalink":"/christmas-list/","dgHomeLink":"false","dgShowBacklinks":"false","dgShowLocalGraph":"false","dgShowFileTree":"false","dgEnableSearch":"false","dgShowToc":"false","dg-note-properties":{}}
 ---
 
+Here's my list for this year! Just throwing out a bunch of ideas!
+
 ```embed
 title: "Instant Pot RIO 6QT"
 image: "http://instantpot.com/cdn/shop/files/IB_112-0212-01_Duo-V6-Unibody-6QT_ATF_Square_Tile1.png?v=1745618942"
