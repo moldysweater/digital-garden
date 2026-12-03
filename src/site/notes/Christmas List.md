@@ -50,11 +50,12 @@ aspectRatio: "100"
 ```embed
 title: "Plastic surgery cop with specs — Quinn Guarino"
 image: "http://static1.squarespace.com/static/5876f34dbe6594c2844bc339/6704d35235745e15ad0c0c88/6a6665eacc64063e79a03826/1785095746159/IMG_3709.jpeg?format=1500w"
-description: "Pencil on paper  Click on for full image   9X12in"
+description: "Pencil on paper - 9X12in"
 url: "https://quinnguarino.org/for-sale/plastic-surgery-cop-with-specs"
 favicon: ""
 aspectRatio: "130.24"
 ```
+
 ```embed
 title: "Atonemo™ Streamplayer"
 image: "http://atonemo.com/cdn/shop/files/atonemo-share-streamplayer.jpg?v=1793113308"
