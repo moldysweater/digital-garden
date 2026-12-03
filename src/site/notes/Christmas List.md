@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/christmas-list/","dgHomeLink":"false","dgShowBacklinks":"false","dgShowFileTree":"false","dgShowToc":"false","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/christmas-list/","dgHomeLink":"false","dgShowBacklinks":"false","dgShowLocalGraph":"false","dgShowFileTree":"false","dgEnableSearch":"false","dgShowToc":"false","dg-note-properties":{}}
 ---
 
 **Instant Pot Rio** 6qt
