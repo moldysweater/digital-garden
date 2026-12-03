@@ -14,6 +14,15 @@ aspectRatio: "94"
 ```
 
 ```embed
+title: "OXO Brew Manual Coffee Grinder"
+image: "https://www.oxo.com/media/catalog/product/cache/9526abe58a368536f220458005aa0000/b/r/brew_11303600_manualcoffeegrinder_apdp_00_main.jpg"
+description: ""
+url: "https://oxo.com/shop/coffee-beverage/oxo-brew-manual-coffee-grinder.html?"
+favicon: ""
+aspectRatio: "100"
+```
+
+```embed
 title: "Lu Walstad Bobble Blocks tee"
 image: "https://assets.bigcartel.com/product_images/5745fbc3-744f-4f81-be30-ecbd548b0993/bobble-blocks-tee.jpg?auto=format&fit=max&h=1200&w=1200"
 description: "100% cotton heavyweight boxy tee, garment dyed a light bone-grey and screen printed locally in NYC. Sizing for these shirts runs a bit big. Model is 5'11\" wearing size L All sales final! Please allow 1-2 weeks for shipping."
