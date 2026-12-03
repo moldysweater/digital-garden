@@ -49,20 +49,6 @@ aspectRatio: "100"
 ```
 
 ```embed
-title: "www.newbalance.com"
-image: "https://nb.scene7.com/is/image/NB/mt26i9_nb_02_i?$pdpflexf2```embed
-title: "New Balance Shoes & Apparel | Official New BalanceÂ® Site"
-image: ""
-description: ""
-url: "https://www.newbalance.com/pd/tds-mt2/MT2V1_LI-FTW-857722.html?dwvar_MT2V1__LI-FTW-857722_style=MT26I9#dwvar_MT2V1__LI-FTW-857722_size=10&dwvar_MT2V1__LI-FTW-857722_style=MT24YJ&dwvar_MT2V1__LI-FTW-857722_width=D&pid=MT2V1_LI-FTW-857722&quantity=1"
-favicon: ""
-```wid=440&hei=440"
-description: ""
-url: "https://www.newbalance.com/pd/tds-mt2/MT2V1_LI-FTW-857722.html?dwvar_MT2V1__LI-FTW-857722_style=MT26I9#dwvar_MT2V1__LI-FTW-857722_size=10&dwvar_MT2V1__LI-FTW-857722_style=MT24YJ&dwvar_MT2V1__LI-FTW-857722_width=D&pid=MT2V1_LI-FTW-857722&quantity=1"
-favicon: ""
-aspectRatio: "100"
-```
-```embed
 title: "Plastic surgery cop with specs — Quinn Guarino"
 image: "http://static1.squarespace.com/static/5876f34dbe6594c2844bc339/6704d35235745e15ad0c0c88/6a6665eacc64063e79a03826/1785095746159/IMG_3709.jpeg?format=1500w"
 description: "Pencil on paper  Click on for full image   9X12in"
