@@ -46,7 +46,7 @@ aspectRatio: "100"
 
 [Heller Melamine Anything](https://www.hellerfurniture.com/collections/accessories)
 ![Pasted image 20261204131540.png\|355](/img/user/Media/Pasted%20image%2020261204131540.png)
-or other fun drinkware/plates
+or other fun drinkware/plates 
 <img src="https://images.squarespace-cdn.com/content/v1/602b172f6e2e5511b4c42733/c3298b3f-ae34-427b-8252-e7bb085118fd/alessicups-mugs-4.jpg?format=450w">
 like these Michael Graves Alessi Ones
 or fun ceramics!
@@ -56,7 +56,7 @@ Penco etc. Sketchbook? Washi Tape? Organization?
 
 **Wine Shop Membership of some kind?**
 
-Cool artist!
+Stuff from cool artists!
 ```embed
 title: "Lu Walstad Bobble Blocks tee"
 image: "https://assets.bigcartel.com/product_images/5745fbc3-744f-4f81-be30-ecbd548b0993/bobble-blocks-tee.jpg?auto=format&fit=max&h=1200&w=1200"
@@ -66,6 +66,14 @@ favicon: ""
 aspectRatio: "125.1303441084463"
 ```
 Size M
+```embed
+title: "Plastic surgery cop with specs — Quinn Guarino"
+image: "http://static1.squarespace.com/static/5876f34dbe6594c2844bc339/6704d35235745e15ad0c0c88/6a6665eacc64063e79a03826/1785095746159/IMG_3709.jpeg?format=1500w"
+description: "Pencil on paper - 9X12in"
+url: "https://quinnguarino.org/for-sale/plastic-surgery-cop-with-specs"
+favicon: ""
+aspectRatio: "130.24"
+```
 
 ```embed
 title: "Atonemo™ Streamplayer"
@@ -76,14 +84,6 @@ favicon: ""
 aspectRatio: "52.5"
 ```
 
-```embed
-title: "Plastic surgery cop with specs — Quinn Guarino"
-image: "http://static1.squarespace.com/static/5876f34dbe6594c2844bc339/6704d35235745e15ad0c0c88/6a6665eacc64063e79a03826/1785095746159/IMG_3709.jpeg?format=1500w"
-description: "Pencil on paper - 9X12in"
-url: "https://quinnguarino.org/for-sale/plastic-surgery-cop-with-specs"
-favicon: ""
-aspectRatio: "130.24"
-```
 
 ```embed
 title: "Running Sunglasses - RIDAR FEVER"
