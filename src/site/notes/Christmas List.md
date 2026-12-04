@@ -3,6 +3,7 @@
 ---
 
 Here's my list for this year! Just throwing out a bunch of ideas!
+---
 
 ```embed
 title: "Instant Pot RIO 6QT"
@@ -13,6 +14,28 @@ favicon: ""
 aspectRatio: "94"
 ```
 
+**Coffee Grinder**
+I was trying to decide! People are really serious about recommending grinders.
+
+```embed
+title: "OXO Brew Adjustable Conical Burr Grinder"
+image: "https://cb.scene7.com/is/image/Crate/OXOBrewCnclBrrCffGrndrS19?$web_pdp_main_carousel_zoom_high$"
+description: ""
+url: "https://www.crateandbarrel.com/oxo-brew-adjustable-conical-burr-grinder/s326688"
+favicon: ""
+```
+or
+```embed
+title: "Baratza Encore Black Coffee Grinder"
+image: "https://cb.scene7.com/is/image/Crate/BaratzaEncCffGrdBlkSSS24_VND?$web_pdp_main_carousel_zoom_high$"
+description: ""
+url: "https://www.crateandbarrel.com/baratza-encore-black-coffee-grinder/s657963"
+favicon: ""
+```
+
+**Wine Shop Membership of some kind?**
+
+Cool artist!
 ```embed
 title: "Lu Walstad Bobble Blocks tee"
 image: "https://assets.bigcartel.com/product_images/5745fbc3-744f-4f81-be30-ecbd548b0993/bobble-blocks-tee.jpg?auto=format&fit=max&h=1200&w=1200"
@@ -82,5 +105,12 @@ url: "https://us.nps-solovair.com/products/s3-995-bg-g"
 favicon: ""
 aspectRatio: "100"
 ```
-
+```embed
+title: "Men's Muckster Low"
+image: "http://muckbootcompany.com/cdn/shop/files/M2L300_gray_profile_1400x1400_5b4e36dc-07ba-406b-a81a-2ec0d5f54151.jpg?v=1752667030"
+description: "Men's Muckster Low"
+url: "https://muckbootcompany.com/products/m2l300?variant=51587700162842"
+favicon: ""
+aspectRatio: "100"
+```
 
