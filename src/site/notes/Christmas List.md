@@ -34,6 +34,16 @@ url: "https://www.crateandbarrel.com/baratza-encore-black-coffee-grinder/s657963
 favicon: ""
 ```
 
+Unnecessary but fun little twin espresso maker:
+```embed
+title: "Gemini Espresso Maker - Classic | Boston General Store"
+image: "http://www.bostongeneralstore.com/cdn/shop/files/gemini-espresso-maker-boston-general-store-9293062.jpg?crop=center&height=1200&v=1769542598&width=1200"
+description: "The Gemini is a small stovetop espresso maker that delivers two perfect cups of espresso at once. Suitable for gas and electric cooktops. Made in Italy."
+url: "https://www.bostongeneralstore.com/products/gemini-espresso-maker-classic?variant=40376437243969"
+favicon: ""
+aspectRatio: "100"
+```
+
 **Wine Shop Membership of some kind?**
 
 Cool artist!
