@@ -14,15 +14,6 @@ aspectRatio: "94"
 ```
 
 ```embed
-title: "OXO Brew Manual Coffee Grinder"
-image: "https://www.oxo.com/media/catalog/product/cache/9526abe58a368536f220458005aa0000/b/r/brew_11303600_manualcoffeegrinder_apdp_00_main.jpg"
-description: ""
-url: "https://oxo.com/shop/coffee-beverage/oxo-brew-manual-coffee-grinder.html?"
-favicon: ""
-aspectRatio: "100"
-```
-
-```embed
 title: "Lu Walstad Bobble Blocks tee"
 image: "https://assets.bigcartel.com/product_images/5745fbc3-744f-4f81-be30-ecbd548b0993/bobble-blocks-tee.jpg?auto=format&fit=max&h=1200&w=1200"
 description: "100% cotton heavyweight boxy tee, garment dyed a light bone-grey and screen printed locally in NYC. Sizing for these shirts runs a bit big. Model is 5'11\" wearing size L All sales final! Please allow 1-2 weeks for shipping."
@@ -64,6 +55,15 @@ description: ""
 url: "https://ridarsport.com/product/detail.html?product_no=230&cate_no=142&display_group=1"
 favicon: ""
 aspectRatio: "150"
+```
+
+```embed
+title: "       alpha mock neck  – Pa'lante Packs"
+image: "https://cdn.shopify.com/s/files/1/0647/0356/1957/files/20250607_Palante_012_1400px_57fb5533-6e26-4966-869f-5a2295083d13.jpg?v=1788906506"
+description: "fabric: 100% polyester polartec alpha direct alpha 120 weight (magenta, white): xs-xl: 5.6, 6, 6.3, 7.2, 7.4 oz recycled alpha 80 weight (blue): xs-xl: 4.4, 4.7, 5, 5.5, 5.8 oz sizes: xs, s, m, l, xl unisex sizing manufactured: usa sizing: this new batch has a slightly more relaxed fit than our previous batch of mock n"
+url: "https://palantepacks.com/products/alpha-mock-neck"
+favicon: ""
+aspectRatio: "100"
 ```
 
 ```embed
