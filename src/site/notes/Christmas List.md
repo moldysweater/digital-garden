@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/christmas-list/","dgHomeLink":"false","dgShowBacklinks":"false","dgShowLocalGraph":"false","dgShowFileTree":"false","dgEnableSearch":"false","dgShowToc":"false","dg-note-properties":{}}
 ---
 
-Here's my list for this year! Just throwing out a bunch of ideas!
+Here's my list for this year - just throwing out a bunch of ideas!
 ---
 
 ```embed
