@@ -54,6 +54,8 @@ or fun ceramics!
 **Anything Japanese Stationary**
 Penco etc. Sketchbook? Washi Tape? Organization?
 
+**Dremel** /
+
 **Wine Shop Membership of some kind?**
 
 Stuff from cool artists!
