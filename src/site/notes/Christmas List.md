@@ -48,7 +48,7 @@ aspectRatio: "100"
 ![Pasted image 20261204131540.png\|355](/img/user/Media/Pasted%20image%2020261204131540.png)
 or other fun drinkware/plates 
 <img src="https://images.squarespace-cdn.com/content/v1/602b172f6e2e5511b4c42733/c3298b3f-ae34-427b-8252-e7bb085118fd/alessicups-mugs-4.jpg?format=450w">
-like these Michael Graves Alessi Ones
+like these Michael Graves Alessi ones
 or fun ceramics!
 
 **Anything Japanese Stationary**
