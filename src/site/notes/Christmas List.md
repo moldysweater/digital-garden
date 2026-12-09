@@ -49,12 +49,19 @@ aspectRatio: "100"
 or other fun drinkware/plates 
 <img src="https://images.squarespace-cdn.com/content/v1/602b172f6e2e5511b4c42733/c3298b3f-ae34-427b-8252-e7bb085118fd/alessicups-mugs-4.jpg?format=450w">
 like these Michael Graves Alessi ones
+```embed
+title: "Coffee Cup (Single) Speckle"
+image: "https://images.squarespace-cdn.com/content/v1/69cd5a0c925fbb288075d882/6952c43f-726f-4d14-9357-349918c81ad2/speckled_single.png?format=750w"
+url: "https://www.bizziceramics.com/shop-1/p/coffee-cup-single-644d8-dllny"
+favicon: ""
+placeholder-id: "embed-1796774608875-08gi337ir"
+```
 or fun ceramics!
 
 **Anything Japanese Stationary**
 Penco etc. Sketchbook? Washi Tape? Organization?
 
-**Dremel** 
+**Dremel**  
 
 **Wine Shop Membership of some kind?**
 
