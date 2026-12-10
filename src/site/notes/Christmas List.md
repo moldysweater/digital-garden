@@ -146,3 +146,12 @@ favicon: ""
 aspectRatio: "100"
 ```
 Size 10.5
+
+```embed
+title: "European Linen Cotton Stitch Quilt in Willowleaf"
+image: "https://images.quince.com/1roNVwvwYFkX0jHICKKVWc/629273c65eb2d37a1b0adf079f5c5eba/U-BEDD-83_GREEN-400_EDITED.jpg?fm=webP&q=90&w=1600"
+description: "100% European linen quilt with a relaxed, textured feel for all-season layering, with breathable, layer-ready comfort for the bed. Shop Quince."
+url: "https://www.quince.com/home/european-linen-cotton-stitch-quilt?color=willowleaf&size=full%252fqueen"
+favicon: ""
+aspectRatio: "125"
+```
